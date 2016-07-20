@@ -10,4 +10,4 @@ A brain is actually a set of matrixes, each value representing a weigth between 
 
 The structure of the Brain is, for now, hard-coded. 3 inputs neurons, 1 middle layout (Hidden) of 3 neurons and 3 outputs neurons. Therefore, each Brain has 3 states matrixes, one for each layout, and 2 weigths matrixes. Inputs to Hidden, and Hidden to Outputs.
 
-/!\ Do not edit the "Log-Lecture", there's for now no protection against corrupted files. /!\ /!\ Do not edit the "Log-Lecture", there's for now no protection against corrupted files. /!\ /!\ Do not edit the "Log-Lecture", there's for now no protection against corrupted files. /!\
+/!\ Do not edit the "Log-Lecture", there's for now no protection against corrupted files. /!\ 
